@@ -1,26 +1,23 @@
-# 🍰 Doce Encanto - Website Institucional
+# Doce Encanto - Website Institucional
 
 > Landing page moderna e elegante para confeitaria artesanal, desenvolvida com scrollytelling e animações sofisticadas.
 
-**[🔗 Ver projeto ao vivo](https://docencanto.vercel.app/)**
+**[Ver projeto ao vivo](https://docencanto.vercel.app/)**
 
-## 📸 Preview
 
-![Doce Encanto Website](https://docencanto.vercel.app/og-image.png)
+## Sobre o Projeto
 
-## 🎯 Sobre o Projeto
-
-Website institucional desenvolvido para a **Doce Encanto**, uma confeitaria artesanal especializada em doces finos e bolos personalizados. O site apresenta a história da marca através de uma experiência imersiva de scrollytelling, combinando narrativa visual com animações suaves e design elegante.
+Projeto de website institucional desenvolvido por mim como base reutilizável para futuros projetos freelancer. A aplicação simula o caso real de uma confeitaria artesanal (Doce Encanto), permitindo validar arquitetura, organização de componentes e fluxo de personalização para pequenos negócios.
 
 ### Funcionalidades Principais
 
-- ✨ **Scrollytelling imersivo** - Experiência de rolagem que conta a história da marca
-- 🎨 **Design premium** - Paleta de cores marsala com detalhes em dourado
-- 📱 **Totalmente responsivo** - Otimizado para todos os dispositivos
-- ⚡ **Performance otimizada** - Carregamento rápido e animações fluidas
-- 🔗 **Integração com cardápio** - Link direto para catálogo online de produtos
+- **Scrollytelling imersivo** - Experiência de rolagem que conta a história da marca
+- **Design sofisticado** - Paleta de cores marsala com detalhes em dourado
+- **Totalmente responsivo** - Otimizado para todos os dispositivos
+- **Performance otimizada** - Carregamento rápido e animações fluidas
+- **Integração com cardápio** - Link direto para catálogo online de produtos
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **[Next.js 16](https://nextjs.org/)** - Framework React para produção
 - **[React 19](https://react.dev/)** - Biblioteca JavaScript para interfaces
@@ -30,7 +27,7 @@ Website institucional desenvolvido para a **Doce Encanto**, uma confeitaria arte
 - **[Vercel Analytics](https://vercel.com/analytics)** - Análise de desempenho
 - **[Lucide Icons](https://lucide.dev/)** - Ícones modernos
 
-## 📦 Instalação e Execução
+## Instalação e Execução
 
 ```bash
 # Clone o repositório
@@ -48,7 +45,7 @@ npm run dev
 
 Abra [http://localhost:3000](http://localhost:3000) no navegador para ver o resultado.
 
-## 🏗️ Build para Produção
+## Build para Produção
 
 ```bash
 # Crie a build otimizada
@@ -79,17 +76,17 @@ doce-encanto-website/
 └── styles/               # Estilos adicionais
 ```
 
-## 🎨 Características de Design
+## Características de Design
 
 - **Paleta de cores**: Marsala (#6B2737), Dourado (#D4AF37), Creme (#FAF7F2)
 - **Tipografia**: Combinação de fontes serif para títulos e sans-serif para corpo
 - **Animações**: Transições suaves com Framer Motion
 - **UX**: Navegação intuitiva com indicadores visuais de progresso
 
-## 📝 Licença
+## Licença
 
 Este projeto foi desenvolvido como portfólio pessoal.
 
 ---
 
-**Desenvolvido com 💜 por William Cerveira**
+**Desenvolvido por William Cerveira**
